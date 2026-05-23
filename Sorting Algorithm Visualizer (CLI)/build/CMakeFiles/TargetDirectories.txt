@@ -1,0 +1,3 @@
+D:/Shayan/Projects/DSA Project/build/CMakeFiles/dsa_lab.dir
+D:/Shayan/Projects/DSA Project/build/CMakeFiles/edit_cache.dir
+D:/Shayan/Projects/DSA Project/build/CMakeFiles/rebuild_cache.dir
